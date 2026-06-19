@@ -17,6 +17,8 @@ builder.Services.AddIdentity<User, IdentityRole>()
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+AppContext.SetSwitch("Npgsql.EnableLegacyTimestampBehavior", true);
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
