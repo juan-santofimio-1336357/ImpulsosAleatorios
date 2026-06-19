@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ImpulsosAleatorios.Admin/ImpulsosAleatorios.Admin.csproj" />
+  <Project Path="ImpulsosAleatorios.api/ImpulsosAleatorios.api.csproj" />
+  <Project Path="ImpulsosAleatorios.Models/ImpulsosAleatorios.Models.csproj" />
+</Solution>
